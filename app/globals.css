@@ -19,8 +19,67 @@
   }
 }
 
+html,
 body {
-  background: var(--background);
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background) url('/qawali-place.png') no-repeat center/cover fixed;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom styling for queue scrollbar */
+.max-h-56.overflow-y-auto::-webkit-scrollbar {
+  width: 10px;
+}
+.max-h-56.overflow-y-auto::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 9999px;
+}
+.max-h-56.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.55);
+  border-radius: 9999px;
+}
+.max-h-56.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.75);
+}
+
+/* Custom styling for react-h5-audio-player to match the background */
+.rhap_container {
+  background: rgba(11, 13, 20, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35) !important;
+}
+.rhap_main-controls-button,
+.rhap_control-button,
+.rhap_volume-button,
+.rhap_volume-slider,
+.rhap_progress-indicator {
+  color: #e2f7ff !important;
+}
+.rhap_progress-filled,
+.rhap_progress-bar,
+.rhap_volume-bar,
+.rhap_volume-rail {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+.rhap_progress-filled,
+.rhap_volume-filled {
+  background: #34d399 !important;
+}
+.rhap_time,
+.rhap_header,
+.rhap_footer,
+.rhap_track-name {
+  color: #f8fafc !important;
+}
+.rhap_progress-indicator {
+  background: #34d399 !important;
+}
+.rhap_button-clear,
+.rhap_button-clear:hover {
+  color: #e2f7ff !important;
 }
