@@ -185,7 +185,7 @@ export default function TrackPlayer({ tracks }: TrackPlayerProps) {
             </div>
             <AudioPlayer
               className="rhap_container"
-              autoPlayAfterSrcChange={false}
+              autoPlayAfterSrcChange={true}
               src={activeTracks[trackIndex].src}
               onClickPrevious={handleClickPrevious}
               onClickNext={handleClickNext}
